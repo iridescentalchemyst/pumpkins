@@ -21,3 +21,20 @@ main.wrap{max-width:1120px}.pk{padding:34px 0 18px}.pk header{margin-bottom:24px
 .face-tile[data-draft]{display:none}body.draft .face-tile[data-draft]{display:flex}
 @media(max-width:700px){.face-grid{grid-template-columns:1fr}.face-tile .exhibit-photo img{height:auto;max-height:420px}.face-tile .r{padding:18px}.pk h2{font-size:2rem}}
 @media print{.face-tile{break-inside:avoid}.face-grid{display:block}.face-tile{margin:0 0 16px}}
+
+/* Rule 28 phone readability (TASKS #55, 2026-11-27 draft): body text 16px, label text 16px (#901), link contrast, tap targets */
+a{color:#9A3A0B}
+dt,dd,.note,.face-tile .r .note,.front,.muted,footer,.exhibit-photo figcaption,.face-tile .exhibit-photo figcaption,.memorial-sources,.photo{font-size:16px}
+.sl,.face-tile .r .sl,.tag,.eyebrow{font-size:16px}
+dl{font-size:16px}dl div{grid-template-columns:96px 1fr}
+.exhibit-photo a{min-height:44px}
+.muted a,li a,p a:not(.go){display:inline-block;min-height:44px;line-height:44px}
+@media(max-width:760px){.jump a{font-size:16px}}.box p{font-size:16px}
+
+/* #936 Training Side 2: lead quote and close-up (2026-11-28) */
+.lead-quote{font:600 1.3rem/1.4 var(--serif);margin:6px 0 4px;color:var(--ink,#2a1d14)}
+.lead-cite{display:block;font:400 16px/1.4 var(--sans);color:var(--mute);margin-top:4px}
+.face-tile .quote-closeup{border-top:1px solid var(--line)}
+/* #901 phone check: no orphaned last word in 16px labels (spacing tightened on phones, never smaller text) */
+.sl,.eyebrow{text-wrap:balance}@media(max-width:520px){.face-tile .r .sl,.sl{letter-spacing:.02em}}
+.face-tile .r .inline-closeup{margin:0 0 12px;border:1px solid var(--line);border-radius:8px}.face-tile .r .inline-closeup img{height:auto;max-height:260px}
